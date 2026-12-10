@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="title">Convert</string>
+    <string name="subtitle">Pick a category, then type a number</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="swap">Swap units</string>
+    <string name="copy">Copy result</string>
+    <string name="copied">Copied</string>
+    <string name="all_units">All units</string>
+    <string name="choose_unit">Choose a unit</string>
+</resources>

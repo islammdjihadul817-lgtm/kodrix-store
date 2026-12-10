@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="8dp">
+
+        <TextView
+            android:id="@+id/angle_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_pill"
+            android:gravity="center"
+            android:paddingHorizontal="14dp"
+            android:text="DEG"
+            android:textAppearance="?attr/textAppearanceLabelMedium"
+            android:textColor="?attr/colorPrimary"
+            android:visibility="invisible" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_sci"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/scientific"
+            app:icon="@drawable/ic_functions"
+            app:iconTint="?attr/colorOnSurfaceVariant" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_history"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/history"
+            app:icon="@drawable/ic_history"
+            app:iconTint="?attr/colorOnSurfaceVariant" />
+    </LinearLayout>
+
+    <!-- Display -->
+    <LinearLayout
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom|end"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/expression"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_bold"
+            android:gravity="end"
+            android:letterSpacing="-0.02"
+            android:maxLines="3"
+            android:text="0"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="56sp" />
+
+        <TextView
+            android:id="@+id/preview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/inter_medium"
+            android:gravity="end"
+            android:maxLines="1"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="26sp" />
+    </LinearLayout>
+
+    <!-- Keys -->
+    <LinearLayout
+        android:id="@+id/keypad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="11dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:id="@+id/sci_panel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+        <LinearLayout style="@style/SciRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_sin"
+                style="@style/Key.Sci"
+                android:tag="sin("
+                android:text="sin" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_cos"
+                style="@style/Key.Sci"
+                android:tag="cos("
+                android:text="cos" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_tan"
+                style="@style/Key.Sci"
+                android:tag="tan("
+                android:text="tan" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_pow"
+                style="@style/Key.Sci"
+                android:tag="^"
+                android:text="xʸ" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/SciRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_ln"
+                style="@style/Key.Sci"
+                android:tag="ln("
+                android:text="ln" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_log"
+                style="@style/Key.Sci"
+                android:tag="log("
+                android:text="log" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_sqrt"
+                style="@style/Key.Sci"
+                android:tag="√("
+                android:text="√" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_fact"
+                style="@style/Key.Sci"
+                android:tag="!"
+                android:text="x!" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/SciRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_lpar"
+                style="@style/Key.Sci"
+                android:tag="("
+                android:text="(" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_rpar"
+                style="@style/Key.Sci"
+                android:tag=")"
+                android:text=")" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_pi"
+                style="@style/Key.Sci"
+                android:tag="π"
+                android:text="π" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_e"
+                style="@style/Key.Sci"
+                android:tag="e"
+                android:text="e" />
+        </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/main_keys"
+            android:layout_width="match_parent"
+            android:layout_height="420dp"
+            android:orientation="vertical">
+
+        <LinearLayout style="@style/KeyRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_ac"
+                style="@style/Key.Fn"
+                android:tag="#ac"
+                android:text="AC" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_del"
+                style="@style/Key.Fn"
+                android:tag="#del"
+                android:contentDescription="@string/backspace"
+                app:icon="@drawable/ic_backspace" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_pct"
+                style="@style/Key.Fn"
+                android:tag="%"
+                android:text="%" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_div"
+                style="@style/Key.Op"
+                android:tag="÷"
+                android:text="÷" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/KeyRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_7"
+                style="@style/Key"
+                android:tag="7"
+                android:text="7" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_8"
+                style="@style/Key"
+                android:tag="8"
+                android:text="8" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_9"
+                style="@style/Key"
+                android:tag="9"
+                android:text="9" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_mul"
+                style="@style/Key.Op"
+                android:tag="×"
+                android:text="×" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/KeyRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_4"
+                style="@style/Key"
+                android:tag="4"
+                android:text="4" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_5"
+                style="@style/Key"
+                android:tag="5"
+                android:text="5" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_6"
+                style="@style/Key"
+                android:tag="6"
+                android:text="6" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_sub"
+                style="@style/Key.Op"
+                android:tag="−"
+                android:text="−" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/KeyRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_1"
+                style="@style/Key"
+                android:tag="1"
+                android:text="1" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_2"
+                style="@style/Key"
+                android:tag="2"
+                android:text="2" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_3"
+                style="@style/Key"
+                android:tag="3"
+                android:text="3" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_add"
+                style="@style/Key.Op"
+                android:tag="+"
+                android:text="+" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/KeyRow">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_neg"
+                style="@style/Key"
+                android:tag="#neg"
+                android:text="±" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_0"
+                style="@style/Key"
+                android:tag="0"
+                android:text="0" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_dot"
+                style="@style/Key"
+                android:tag="."
+                android:text="." />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/key_eq"
+                style="@style/Key.Eq"
+                android:tag="#eq"
+                android:text="=" />
+        </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

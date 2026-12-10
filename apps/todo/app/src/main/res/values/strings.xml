@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Todo Manager</string>
+    <string name="my_tasks">My tasks</string>
+    <string name="new_task">New task</string>
+    <string name="edit_task">Edit task</string>
+    <string name="title_hint">What do you need to do?</string>
+    <string name="note_hint">Note (optional)</string>
+    <string name="priority">Priority</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="due">Due</string>
+    <string name="pick_date">Date</string>
+    <string name="pick_time">Time</string>
+    <string name="no_due">No due date</string>
+    <string name="save">Save task</string>
+    <string name="delete">Delete</string>
+    <string name="deleted">Task deleted</string>
+    <string name="undo">Undo</string>
+    <string name="title_required">Give the task a name</string>
+    <string name="filter_all">All</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_done">Done</string>
+    <string name="empty_title">You\'re all clear</string>
+    <string name="empty_all">Tap New task to add your first one.</string>
+    <string name="empty_today">Nothing due today. Enjoy it.</string>
+    <string name="empty_upcoming">No upcoming tasks with a due date.</string>
+    <string name="empty_done">Finished tasks will show up here.</string>
+    <string name="clear_due">Remove due date</string>
+</resources>

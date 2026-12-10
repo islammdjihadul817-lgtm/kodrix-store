@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="history">History</string>
+    <string name="clear">Clear</string>
+    <string name="scientific">Scientific mode</string>
+    <string name="no_history">Your calculations will show up here</string>
+    <string name="copied">Copied</string>
+    <string name="error">Error</string>
+    <string name="divide_by_zero">Can\'t divide by zero</string>
+    <string name="backspace">Delete</string>
+</resources>

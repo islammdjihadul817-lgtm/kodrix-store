@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="notes">Notes</string>
+    <string name="search_hint">Search notes</string>
+    <string name="all">All</string>
+    <string name="favorites">★ Favorites</string>
+    <string name="new_folder">+ Folder</string>
+    <string name="new_note">New note</string>
+    <string name="title_hint">Title</string>
+    <string name="body_hint">Start writing…</string>
+    <string name="back">Back</string>
+    <string name="favorite">Favorite</string>
+    <string name="color">Color</string>
+    <string name="folder">Folder</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete this note?</string>
+    <string name="delete_body">This can\'t be undone.</string>
+    <string name="cancel">Cancel</string>
+    <string name="create">Create</string>
+    <string name="folder_name">Folder name</string>
+    <string name="no_folder">No folder</string>
+    <string name="delete_folder">Delete folder</string>
+    <string name="delete_folder_body">Notes inside stay, they just leave the folder.</string>
+    <string name="empty_title">Start your first note</string>
+    <string name="empty_body">Tap + to write something down.</string>
+    <string name="empty_search">No notes match your search.</string>
+    <string name="note_color">Note color</string>
+</resources>

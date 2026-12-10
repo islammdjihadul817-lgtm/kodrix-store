@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="c_primary">#C4A6FF</color>
+    <color name="c_onPrimary">#2E0F6E</color>
+    <color name="c_primaryContainer">#4B2A99</color>
+    <color name="c_onPrimaryContainer">#EEE5FF</color>
+    <color name="c_background">#110E18</color>
+    <color name="c_sclow">#171320</color>
+    <color name="c_sc">#1E1929</color>
+    <color name="c_sch">#262033</color>
+    <color name="c_schh">#2F283E</color>
+    <color name="c_onSurface">#F1EDFA</color>
+    <color name="c_onSurfaceVariant">#A69FBF</color>
+    <color name="c_outline">#625A7D</color>
+    <color name="c_outlineVariant">#2B2539</color>
+    <color name="c_error">#FFB4AB</color>
+    <color name="note_bg_0">#1E1929</color>
+    <color name="note_fg_0">#F1EDFA</color>
+    <color name="note_bg_1">#3A3220</color>
+    <color name="note_fg_1">#FFE6A3</color>
+    <color name="note_bg_2">#2E2747</color>
+    <color name="note_fg_2">#DCD2FF</color>
+    <color name="note_bg_3">#1D3A31</color>
+    <color name="note_fg_3">#B9F0DE</color>
+    <color name="note_bg_4">#40232B</color>
+    <color name="note_fg_4">#FFC9D4</color>
+    <color name="note_bg_5">#1E2D45</color>
+    <color name="note_fg_5">#C4DCFF</color>
+</resources>

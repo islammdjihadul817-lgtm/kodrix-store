@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "items": [
+    { "id": "calculator", "name": "Calculator", "author": "KODRIX", "kind": "project", "language": "Java", "featured": true, "accent": "#FF9F1C", "updated": "2026-12-11",
+      "zip": "downloads/calculator.zip", "tags": ["utility", "scientific", "history"],
+      "description": "Basic and scientific calculator with live results, history and copy." },
+    { "id": "unitconverter", "name": "Unit Converter", "author": "KODRIX", "kind": "project", "language": "Java", "featured": true, "accent": "#4F46E5", "updated": "2026-12-11",
+      "zip": "downloads/unitconverter.zip", "tags": ["utility", "length", "weight", "temperature"],
+      "description": "Eight categories, swap, copy and every unit at once. Includes katha and bigha." },
+    { "id": "todo", "name": "Todo Manager", "author": "KODRIX", "kind": "project", "language": "Java", "featured": true, "accent": "#0E9F6E", "updated": "2026-12-11",
+      "zip": "downloads/todo.zip", "tags": ["productivity", "tasks", "deadlines"],
+      "description": "Tasks with priority, due date and time, filters, progress and swipe to delete." },
+    { "id": "notes", "name": "Notes", "author": "KODRIX", "kind": "project", "language": "Java", "featured": true, "accent": "#7C3AED", "updated": "2026-12-11",
+      "zip": "downloads/notes.zip", "tags": ["productivity", "folders", "search"],
+      "description": "Colorful notes with folders, favorites, search, share and autosave." },
+    { "id": "plugin-flutter", "name": "Flutter", "author": "KODRIX", "kind": "plugin", "language": "Dart", "accent": "#00C8FF", "updated": "2026-12-10",
+      "description": "Dart projects, syntax and cloud builds.", "tags": ["framework"] },
+    { "id": "plugin-capacitor", "name": "Capacitor", "author": "KODRIX", "kind": "plugin", "language": "HTML/JS", "accent": "#00E8A2", "updated": "2026-12-10",
+      "description": "Turn an HTML, CSS and JS app into an Android app.", "tags": ["framework"] }
+  ]
+}

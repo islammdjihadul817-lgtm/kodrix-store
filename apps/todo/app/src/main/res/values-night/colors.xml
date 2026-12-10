@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="c_primary">#4ADE9F</color>
+    <color name="c_onPrimary">#003824</color>
+    <color name="c_primaryContainer">#0B5A3F</color>
+    <color name="c_onPrimaryContainer">#C2F5DD</color>
+    <color name="c_background">#0D1412</color>
+    <color name="c_sclow">#121B18</color>
+    <color name="c_sc">#18231F</color>
+    <color name="c_sch">#1F2C27</color>
+    <color name="c_schh">#273631</color>
+    <color name="c_onSurface">#E8F3EE</color>
+    <color name="c_onSurfaceVariant">#9DB5AB</color>
+    <color name="c_outline">#587168</color>
+    <color name="c_outlineVariant">#25332E</color>
+    <color name="c_error">#FFB4AB</color>
+    <color name="prio_high_bg">#4A1D1A</color>
+    <color name="prio_high_fg">#FFB4A8</color>
+    <color name="prio_med_bg">#43340F</color>
+    <color name="prio_med_fg">#FFD77A</color>
+    <color name="prio_low_bg">#1A2A4A</color>
+    <color name="prio_low_fg">#A8C7FF</color>
+</resources>
