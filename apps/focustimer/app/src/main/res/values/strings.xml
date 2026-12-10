@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Focus Timer</string>
+    <string name="title">Focus</string>
+    <string name="settings">Timer settings</string>
+    <string name="mode_focus">Focus</string>
+    <string name="mode_short">Short break</string>
+    <string name="mode_long">Long break</string>
+    <string name="hint_focus">Stay with one thing</string>
+    <string name="hint_break">Breathe, stretch, drink water</string>
+    <string name="task_hint">What are you working on?</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="reset">Reset</string>
+    <string name="skip">Skip</string>
+    <string name="today">Today</string>
+    <string name="this_week">This week</string>
+    <string name="focus_time">Focus time</string>
+    <string name="sessions">Sessions</string>
+    <string name="streak">Day streak</string>
+    <string name="focus_length">Focus length</string>
+    <string name="short_length">Short break</string>
+    <string name="long_length">Long break</string>
+    <string name="rounds">Focus sessions before a long break</string>
+    <string name="auto_breaks">Start breaks by themselves</string>
+    <string name="auto_focus">Start focus by itself after a break</string>
+    <string name="sound">Sound when time is up</string>
+    <string name="vibrate">Vibrate when time is up</string>
+    <string name="done">Done</string>
+    <string name="channel">Timer finished</string>
+    <string name="notif_focus_done">Focus session done. Time for a break.</string>
+    <string name="notif_break_done">Break is over. Ready to focus?</string>
+</resources>

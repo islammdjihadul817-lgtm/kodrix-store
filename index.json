@@ -87,6 +87,90 @@
       "screens": []
     },
     {
+      "id": "focustimer",
+      "name": "Focus Timer",
+      "author": "KODRIX",
+      "kind": "project",
+      "language": "Java",
+      "featured": true,
+      "accent": "#F2545B",
+      "updated": "2026-12-11",
+      "zip": "downloads/focustimer.zip",
+      "tags": [
+        "pomodoro",
+        "focus",
+        "stats"
+      ],
+      "description": "Pomodoro timer with focus and break modes, notifications, streaks and a weekly chart.",
+      "category": "Productivity",
+      "size": "1.1 MB",
+      "icon": "icons/focustimer.png",
+      "screens": []
+    },
+    {
+      "id": "habits",
+      "name": "Habit Tracker",
+      "author": "KODRIX",
+      "kind": "project",
+      "language": "Java",
+      "featured": true,
+      "accent": "#0F8B8D",
+      "updated": "2026-12-11",
+      "zip": "downloads/habits.zip",
+      "tags": [
+        "habits",
+        "streaks",
+        "heatmap"
+      ],
+      "description": "Daily habits with emoji, streaks, a 7-day row and a 16-week heatmap.",
+      "category": "Productivity",
+      "size": "1.1 MB",
+      "icon": "icons/habits.png",
+      "screens": []
+    },
+    {
+      "id": "expenses",
+      "name": "Expense Tracker",
+      "author": "KODRIX",
+      "kind": "project",
+      "language": "Java",
+      "featured": true,
+      "accent": "#2563EB",
+      "updated": "2026-12-11",
+      "zip": "downloads/expenses.zip",
+      "tags": [
+        "money",
+        "budget",
+        "chart"
+      ],
+      "description": "Income and expenses by month, budget bar, category donut chart and CSV export.",
+      "category": "Finance",
+      "size": "1.1 MB",
+      "icon": "icons/expenses.png",
+      "screens": []
+    },
+    {
+      "id": "colorstudio",
+      "name": "Color Studio",
+      "author": "KODRIX",
+      "kind": "project",
+      "language": "Java",
+      "featured": true,
+      "accent": "#DB2777",
+      "updated": "2026-12-11",
+      "zip": "downloads/colorstudio.zip",
+      "tags": [
+        "colors",
+        "palette",
+        "contrast"
+      ],
+      "description": "Color picker, harmonies, contrast checker and a palette generator with locks.",
+      "category": "Design",
+      "size": "1.1 MB",
+      "icon": "icons/colorstudio.png",
+      "screens": []
+    },
+    {
       "id": "plugin-flutter",
       "name": "Flutter",
       "author": "KODRIX",

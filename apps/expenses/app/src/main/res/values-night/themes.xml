@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.App" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/c_primary</item>
+        <item name="colorOnPrimary">@color/c_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/c_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/c_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/c_primary</item>
+        <item name="colorOnSecondary">@color/c_onPrimary</item>
+        <item name="colorSecondaryContainer">@color/c_primaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/c_onPrimaryContainer</item>
+        <item name="colorTertiary">@color/c_primary</item>
+        <item name="colorOnTertiary">@color/c_onPrimary</item>
+        <item name="colorTertiaryContainer">@color/c_primaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/c_onPrimaryContainer</item>
+        <item name="colorError">@color/c_error</item>
+        <item name="colorOnError">#690005</item>
+        <item name="colorErrorContainer">#93000A</item>
+        <item name="colorOnErrorContainer">#FFDAD6</item>
+        <item name="android:colorBackground">@color/c_background</item>
+        <item name="colorOnBackground">@color/c_onSurface</item>
+        <item name="colorSurface">@color/c_background</item>
+        <item name="colorOnSurface">@color/c_onSurface</item>
+        <item name="colorSurfaceVariant">@color/c_sch</item>
+        <item name="colorOnSurfaceVariant">@color/c_onSurfaceVariant</item>
+        <item name="colorSurfaceContainerLowest">@color/c_sclow</item>
+        <item name="colorSurfaceContainerLow">@color/c_sclow</item>
+        <item name="colorSurfaceContainer">@color/c_sc</item>
+        <item name="colorSurfaceContainerHigh">@color/c_sch</item>
+        <item name="colorSurfaceContainerHighest">@color/c_schh</item>
+        <item name="colorOutline">@color/c_outline</item>
+        <item name="colorOutlineVariant">@color/c_outlineVariant</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.App.BottomSheet</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.App.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TextAppearance.App.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.App.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.App.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.App.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.App.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.App.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.App.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.App.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.App.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.App.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.App.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.App.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.App.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.App.LabelSmall</item>
+    </style>
+</resources>

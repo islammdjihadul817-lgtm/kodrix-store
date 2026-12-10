@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Habit Tracker</string>
+    <string name="habits">Habits</string>
+    <string name="new_habit">New habit</string>
+    <string name="edit_habit">Edit habit</string>
+    <string name="name_hint">Habit name, like Read 10 pages</string>
+    <string name="name_required">Give the habit a name</string>
+    <string name="icon">Icon</string>
+    <string name="color">Color</string>
+    <string name="save">Save habit</string>
+    <string name="delete">Delete habit</string>
+    <string name="delete_title">Delete this habit?</string>
+    <string name="delete_body">Its history goes too. This can\'t be undone.</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="current_streak">Current streak</string>
+    <string name="best_streak">Best streak</string>
+    <string name="total">Times done</string>
+    <string name="rate">Last 30 days</string>
+    <string name="history">Last 16 weeks</string>
+    <string name="mark_today">Mark today</string>
+    <string name="empty_title">Build your first habit</string>
+    <string name="empty_body">Small things, every day. Tap New habit to start.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="c_primary">#8FB2FF</color>
+    <color name="c_onPrimary">#0A2A6B</color>
+    <color name="c_primaryContainer">#1E3F8F</color>
+    <color name="c_onPrimaryContainer">#DCE7FF</color>
+    <color name="c_background">#0D1018</color>
+    <color name="c_sclow">#131722</color>
+    <color name="c_sc">#1A1F2C</color>
+    <color name="c_sch">#222836</color>
+    <color name="c_schh">#2B3242</color>
+    <color name="c_onSurface">#ECEFF8</color>
+    <color name="c_onSurfaceVariant">#A3AAC2</color>
+    <color name="c_outline">#5D657F</color>
+    <color name="c_outlineVariant">#262C3A</color>
+    <color name="c_error">#FFB4AB</color>
+    <color name="income">#4ADE9F</color>
+    <color name="expense">#FF8A8A</color>
+    <color name="card_start">#2F55C7</color>
+    <color name="card_end">#1A2F7A</color>
+</resources>

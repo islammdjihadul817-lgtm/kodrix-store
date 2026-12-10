@@ -11,6 +11,10 @@ that builds offline on the phone.
 | Unit Converter | Eight categories, swap, copy, every unit at once |
 | Todo Manager | Tasks with priority, due dates, filters and progress |
 | Notes | Colorful notes with folders, favorites, search and share |
+| Focus Timer | Pomodoro timer with notifications, streaks and a weekly chart |
+| Habit Tracker | Daily habits with streaks and a 16-week heatmap |
+| Expense Tracker | Monthly income and expenses, budget, donut chart, CSV export |
+| Color Studio | Color picker, harmonies, contrast checker, palette generator |
 
 - `index.json` is the catalog KODRIX reads.
 - `apps/` holds the source of each app.

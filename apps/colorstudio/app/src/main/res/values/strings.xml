@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Color Studio</string>
+    <string name="tab_picker">Picker</string>
+    <string name="tab_generate">Generate</string>
+    <string name="tab_saved">Saved</string>
+    <string name="tap_to_copy">Tap to copy</string>
+    <string name="copied">Copied %1$s</string>
+    <string name="hex">HEX</string>
+    <string name="hue">Hue</string>
+    <string name="saturation">Saturation</string>
+    <string name="lightness">Lightness</string>
+    <string name="values">Values</string>
+    <string name="harmonies">Harmonies</string>
+    <string name="contrast">Contrast</string>
+    <string name="use_in_generator">Use in generator</string>
+    <string name="generate">Generate</string>
+    <string name="save_palette">Save</string>
+    <string name="saved_palettes">Saved palettes</string>
+    <string name="saved">Palette saved</string>
+    <string name="deleted">Palette deleted</string>
+    <string name="undo">Undo</string>
+    <string name="share">Share</string>
+    <string name="lock">Lock color</string>
+    <string name="generator_hint">Tap Generate for a new palette. Lock the colors you like.</string>
+    <string name="empty_saved">Palettes you save show up here.</string>
+    <string name="bad_hex">Use 6 hex digits, like FF5733</string>
+</resources>
