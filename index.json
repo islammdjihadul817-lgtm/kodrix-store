@@ -20,7 +20,9 @@
       "category": "Utility",
       "size": "1.1 MB",
       "icon": "icons/calculator.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-calculator/calculator.zip",
+      "reviews": 2
     },
     {
       "id": "unitconverter",
@@ -42,7 +44,9 @@
       "category": "Utility",
       "size": "1.1 MB",
       "icon": "icons/unitconverter.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-unitconverter/unitconverter.zip",
+      "reviews": 3
     },
     {
       "id": "todo",
@@ -63,7 +67,9 @@
       "category": "Productivity",
       "size": "1.1 MB",
       "icon": "icons/todo.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-todo/todo.zip",
+      "reviews": 4
     },
     {
       "id": "notes",
@@ -84,7 +90,9 @@
       "category": "Productivity",
       "size": "1.1 MB",
       "icon": "icons/notes.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-notes/notes.zip",
+      "reviews": 5
     },
     {
       "id": "focustimer",
@@ -105,7 +113,9 @@
       "category": "Productivity",
       "size": "1.1 MB",
       "icon": "icons/focustimer.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-focustimer/focustimer.zip",
+      "reviews": 6
     },
     {
       "id": "habits",
@@ -126,7 +136,9 @@
       "category": "Productivity",
       "size": "1.1 MB",
       "icon": "icons/habits.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-habits/habits.zip",
+      "reviews": 7
     },
     {
       "id": "expenses",
@@ -147,7 +159,9 @@
       "category": "Finance",
       "size": "1.1 MB",
       "icon": "icons/expenses.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-expenses/expenses.zip",
+      "reviews": 8
     },
     {
       "id": "colorstudio",
@@ -168,7 +182,9 @@
       "category": "Design",
       "size": "1.1 MB",
       "icon": "icons/colorstudio.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-colorstudio/colorstudio.zip",
+      "reviews": 9
     },
     {
       "id": "inventory",
@@ -189,7 +205,9 @@
       "category": "Business",
       "size": "1.1 MB",
       "icon": "icons/inventory.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-inventory/inventory.zip",
+      "reviews": 10
     },
     {
       "id": "pos",
@@ -210,7 +228,9 @@
       "category": "Business",
       "size": "1.1 MB",
       "icon": "icons/pos.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-pos/pos.zip",
+      "reviews": 11
     },
     {
       "id": "invoice",
@@ -231,7 +251,9 @@
       "category": "Business",
       "size": "1.1 MB",
       "icon": "icons/invoice.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-invoice/invoice.zip",
+      "reviews": 12
     },
     {
       "id": "fonts",
@@ -252,7 +274,9 @@
       "category": "Creative",
       "size": "1.1 MB",
       "icon": "icons/fonts.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-fonts/fonts.zip",
+      "reviews": 13
     },
     {
       "id": "bio",
@@ -273,7 +297,9 @@
       "category": "Creative",
       "size": "1.1 MB",
       "icon": "icons/bio.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-bio/bio.zip",
+      "reviews": 14
     },
     {
       "id": "currency",
@@ -294,7 +320,9 @@
       "category": "Finance",
       "size": "1.1 MB",
       "icon": "icons/currency.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-currency/currency.zip",
+      "reviews": 15
     },
     {
       "id": "wallpapers",
@@ -315,7 +343,9 @@
       "category": "Design",
       "size": "1.1 MB",
       "icon": "icons/wallpapers.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-wallpapers/wallpapers.zip",
+      "reviews": 16
     },
     {
       "id": "qr",
@@ -336,7 +366,9 @@
       "category": "Utility",
       "size": "1.1 MB",
       "icon": "icons/qr.png",
-      "screens": []
+      "screens": [],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-qr/qr.zip",
+      "reviews": 17
     },
     {
       "id": "fly-code1-calcuvav13premiumui",
@@ -365,7 +397,9 @@
         "screens/fly-code1-calcuvav13premiumui/1.jpg",
         "screens/fly-code1-calcuvav13premiumui/2.jpg",
         "screens/fly-code1-calcuvav13premiumui/3.jpg"
-      ]
+      ],
+      "download": "https://github.com/islammdjihadul817-lgtm/kodrix-store/releases/download/app-fly-code1-calcuvav13premiumui/fly-code1-calcuvav13premiumui.zip",
+      "reviews": 18
     },
     {
       "id": "plugin-flutter",
