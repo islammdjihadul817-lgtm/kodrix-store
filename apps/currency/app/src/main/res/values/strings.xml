@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Currency Converter</string>
+    <string name="title">Currency</string>
+    <string name="refresh">Refresh rates</string>
+    <string name="amount">Amount</string>
+    <string name="converted">Converted</string>
+    <string name="swap">Swap currencies</string>
+    <string name="copy">Copy result</string>
+    <string name="copied">Copied</string>
+    <string name="quick">Quick list</string>
+    <string name="add_currency">Add currency</string>
+    <string name="choose">Choose a currency</string>
+    <string name="search">Search currency</string>
+    <string name="no_rates">No rates yet. Connect to the internet and tap refresh.</string>
+    <string name="offline">Couldn\'t update rates, using the last saved ones.</string>
+    <string name="loading">Getting the latest rates…</string>
+    <string name="source">Rates by Exchange Rate API</string>
+    <string name="remove_hint">Long-press a row to remove it</string>
+</resources>

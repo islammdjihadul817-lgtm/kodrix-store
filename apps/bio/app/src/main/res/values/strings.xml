@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Bio Generator</string>
+    <string name="create">Create</string>
+    <string name="saved">Saved</string>
+    <string name="about_you">About you</string>
+    <string name="name_hint">Name (optional)</string>
+    <string name="role_hint">What you do, like Android developer</string>
+    <string name="location_hint">City or country (optional)</string>
+    <string name="interests">Interests</string>
+    <string name="interest_hint">Add an interest</string>
+    <string name="add">Add</string>
+    <string name="suggestions">Tap to add</string>
+    <string name="platform">Platform</string>
+    <string name="vibe">Vibe</string>
+    <string name="use_emoji">Use emoji</string>
+    <string name="generate">Generate bios</string>
+    <string name="more">Generate more</string>
+    <string name="copied">Copied</string>
+    <string name="copy">Copy</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="saved_toast">Saved</string>
+    <string name="no_saved">Bios you save show up here.</string>
+    <string name="results">Your bios</string>
+</resources>

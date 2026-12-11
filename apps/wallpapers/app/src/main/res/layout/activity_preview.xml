@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <ImageView
+        android:id="@+id/img"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:id="@+id/clock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:format12Hour="h:mm"
+            android:format24Hour="HH:mm"
+            android:shadowColor="#66000000"
+            android:shadowRadius="10"
+            android:textAppearance="@style/TextAppearance.App.DisplayLarge"
+            android:textColor="#FFFFFF" />
+
+        <TextClock
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:format12Hour="EEEE, d MMMM"
+            android:format24Hour="EEEE, d MMMM"
+            android:shadowColor="#66000000"
+            android:shadowRadius="8"
+            android:textAppearance="@style/TextAppearance.App.TitleMedium"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:padding="12dp">
+
+        <ImageButton
+            android:id="@+id/back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_glass_round"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="12dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:shadowColor="#99000000"
+            android:shadowRadius="6"
+            android:textAppearance="@style/TextAppearance.App.TitleMedium"
+            android:textColor="#FFFFFF" />
+
+        <ImageButton
+            android:id="@+id/star"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_glass_round"
+            android:contentDescription="@string/favorite"
+            android:src="@drawable/ic_star_border"
+            app:tint="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bottom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_glass"
+            android:padding="6dp">
+
+            <TextView
+                android:id="@+id/btn_style"
+                style="@style/GlassButton"
+                android:text="@string/style"
+                app:drawableTopCompat="@drawable/ic_tune" />
+
+            <TextView
+                android:id="@+id/btn_colors"
+                style="@style/GlassButton"
+                android:text="@string/colors"
+                app:drawableTopCompat="@drawable/ic_palette" />
+
+            <TextView
+                android:id="@+id/btn_shuffle"
+                style="@style/GlassButton"
+                android:text="@string/shuffle"
+                app:drawableTopCompat="@drawable/ic_shuffle" />
+
+            <TextView
+                android:id="@+id/btn_save"
+                style="@style/GlassButton"
+                android:text="@string/save"
+                app:drawableTopCompat="@drawable/ic_download" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_set"
+            style="@style/Widget.App.Button"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#FFFFFF"
+            android:text="@string/set"
+            android:textColor="#111111" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/busy"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:indeterminateTint="#FFFFFF"
+        android:visibility="gone" />
+</FrameLayout>

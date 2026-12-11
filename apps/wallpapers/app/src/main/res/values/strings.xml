@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Wallpapers</string>
+    <string name="all">All</string>
+    <string name="favorites">Favorites</string>
+    <string name="create">Create</string>
+    <string name="no_favorites">No favorites yet</string>
+    <string name="no_favorites_hint">Tap the star on any wallpaper to keep it here.</string>
+    <string name="set">Set wallpaper</string>
+    <string name="save">Save</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="style">Style</string>
+    <string name="colors">Colors</string>
+    <string name="set_where">Set as</string>
+    <string name="home">Home screen</string>
+    <string name="lock">Lock screen</string>
+    <string name="both">Home and lock screen</string>
+    <string name="done_set">Wallpaper set</string>
+    <string name="done_save">Saved to Pictures</string>
+    <string name="failed">Something went wrong</string>
+    <string name="need_storage">Storage permission is needed to save</string>
+    <string name="favorite">Favorite</string>
+    <string name="back">Back</string>
+    <string name="count">%d wallpapers</string>
+</resources>

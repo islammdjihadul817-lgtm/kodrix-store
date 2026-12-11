@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="c_primary">#BE123C</color>
+    <color name="c_onPrimary">#FFFFFF</color>
+    <color name="c_primaryContainer">#FFE0E6</color>
+    <color name="c_onPrimaryContainer">#4C0519</color>
+    <color name="c_background">#FFF8F9</color>
+    <color name="c_sclow">#FFFFFF</color>
+    <color name="c_sc">#FAEDEF</color>
+    <color name="c_sch">#F5E4E7</color>
+    <color name="c_schh">#EFDADE</color>
+    <color name="c_onSurface">#22161A</color>
+    <color name="c_onSurfaceVariant">#6E5459</color>
+    <color name="c_outline">#A88D93</color>
+    <color name="c_outlineVariant">#F0DEE2</color>
+    <color name="c_error">#BA1A1A</color>
+</resources>

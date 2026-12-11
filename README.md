@@ -19,6 +19,10 @@ that builds offline on the phone.
 | Mini POS | Cart, cash and change, receipts and daily sales |
 | Invoice Maker | Invoices with tax and discount, customers, PDF sharing |
 | Font Generator | 32 fancy Unicode text styles to copy |
+| Bio Generator | Social bios matched to each platform's character limit |
+| Currency Converter | Live rates for 38 currencies, works offline with the last rates |
+| Wallpapers | 60 code-drawn wallpapers, set on home or lock screen |
+| QR Scanner | Scan and create QR codes and barcodes, with history (needs internet for the first build) |
 
 - `index.json` is the catalog KODRIX reads.
 - `apps/` holds the source of each app.
