@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Font Generator</string>
+    <string name="title">Fonts</string>
+    <string name="subtitle">Type once, copy any style</string>
+    <string name="hint">Type something</string>
+    <string name="clear">Clear</string>
+    <string name="paste">Paste</string>
+    <string name="all">All styles</string>
+    <string name="favorites">★ Favorites</string>
+    <string name="copied">Copied</string>
+    <string name="copy">Copy</string>
+    <string name="favorite">Favorite</string>
+    <string name="no_favorites">Tap ☆ on a style to keep it here.</string>
+    <string name="styles_count">%1$d styles</string>
+</resources>

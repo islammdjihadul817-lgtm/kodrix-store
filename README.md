@@ -15,6 +15,10 @@ that builds offline on the phone.
 | Habit Tracker | Daily habits with streaks and a 16-week heatmap |
 | Expense Tracker | Monthly income and expenses, budget, donut chart, CSV export |
 | Color Studio | Color picker, harmonies, contrast checker, palette generator |
+| Inventory Manager | Stock tracking with low-stock alerts, history and CSV export |
+| Mini POS | Cart, cash and change, receipts and daily sales |
+| Invoice Maker | Invoices with tax and discount, customers, PDF sharing |
+| Font Generator | 32 fancy Unicode text styles to copy |
 
 - `index.json` is the catalog KODRIX reads.
 - `apps/` holds the source of each app.
