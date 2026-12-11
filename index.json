@@ -339,6 +339,35 @@
       "screens": []
     },
     {
+      "id": "fly-code1-calcuvav13premiumui",
+      "name": "CALCUVA",
+      "author": "fly-code1",
+      "publisher": "fly-code1",
+      "kind": "project",
+      "language": "Java",
+      "featured": false,
+      "accent": "#343337",
+      "updated": "2026-12-11",
+      "zip": "downloads/fly-code1-calcuvav13premiumui.zip",
+      "tags": [
+        "calculator",
+        "math",
+        "calculations",
+        "smart calculator",
+        "everyday tools",
+        "productivity"
+      ],
+      "description": "CALCUVA is a modern, smart, and elegant calculator designed to make everyday calculations simple and effortless. Enjoy a clean interface, smooth experience, and powerful calculation tools in one place. CALCUVA combines simplicity, speed, and style to deliver a better calculation experience.",
+      "category": "Utility",
+      "size": "0.1 MB",
+      "icon": "icons/fly-code1-calcuvav13premiumui.png",
+      "screens": [
+        "screens/fly-code1-calcuvav13premiumui/1.jpg",
+        "screens/fly-code1-calcuvav13premiumui/2.jpg",
+        "screens/fly-code1-calcuvav13premiumui/3.jpg"
+      ]
+    },
+    {
       "id": "plugin-flutter",
       "name": "Flutter",
       "author": "KODRIX",
