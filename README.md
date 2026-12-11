@@ -29,3 +29,10 @@ that builds offline on the phone.
 - `downloads/` holds the zip KODRIX installs.
 
 The Inter font is used under the SIL Open Font License (see each app's `assets/INTER_LICENSE.txt`).
+
+## Publish your app
+
+Anyone can publish a project from KODRIX: **Dashboard → ⋮ on a project → Publish to Explore**.
+KODRIX sends it here as a pull request (`submissions/<you>-<app>.json`, the zip, the icon and screenshots).
+A check runs on every request; after the KODRIX team merges it, `index.json` is rebuilt automatically
+and the app appears in Explore under your GitHub name.

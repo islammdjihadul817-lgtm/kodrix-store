@@ -1,0 +1,20 @@
+name: Check publish request
+on:
+  pull_request:
+    paths: ["submissions/**", "downloads/**", "icons/**", "screens/**"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check files
+        env:
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          files=$(git diff --name-only "$BASE"...HEAD)
+          python3 tools/check_submission.py "$AUTHOR" $files
