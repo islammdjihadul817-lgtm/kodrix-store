@@ -1,7 +1,7 @@
 {
  "items": {
   "calculator": {
-   "downloads": 0,
+   "downloads": 2,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -15,7 +15,7 @@
    "reviews": 0
   },
   "unitconverter": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -29,7 +29,7 @@
    "reviews": 0
   },
   "todo": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -43,7 +43,7 @@
    "reviews": 0
   },
   "notes": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -57,7 +57,7 @@
    "reviews": 0
   },
   "focustimer": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -71,7 +71,7 @@
    "reviews": 0
   },
   "habits": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -85,7 +85,7 @@
    "reviews": 0
   },
   "expenses": {
-   "downloads": 0,
+   "downloads": 2,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -99,7 +99,7 @@
    "reviews": 0
   },
   "colorstudio": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -113,7 +113,7 @@
    "reviews": 0
   },
   "inventory": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -127,7 +127,7 @@
    "reviews": 0
   },
   "pos": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -141,7 +141,7 @@
    "reviews": 0
   },
   "invoice": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -155,7 +155,7 @@
    "reviews": 0
   },
   "fonts": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -169,7 +169,7 @@
    "reviews": 0
   },
   "bio": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -183,7 +183,7 @@
    "reviews": 0
   },
   "currency": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -197,7 +197,7 @@
    "reviews": 0
   },
   "wallpapers": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -211,7 +211,7 @@
    "reviews": 0
   },
   "qr": {
-   "downloads": 0,
+   "downloads": 1,
    "likes": 0,
    "rating": 0,
    "ratings": 0,
@@ -225,18 +225,18 @@
    "reviews": 0
   },
   "fly-code1-calcuvav13premiumui": {
-   "downloads": 0,
-   "likes": 0,
-   "rating": 0,
-   "ratings": 0,
+   "downloads": 2,
+   "likes": 1,
+   "rating": 5.0,
+   "ratings": 1,
    "histogram": [
     0,
     0,
     0,
     0,
-    0
+    1
    ],
-   "reviews": 0
+   "reviews": 1
   }
  }
 }
