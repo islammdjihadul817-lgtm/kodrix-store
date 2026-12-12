@@ -1,0 +1,22 @@
+{
+  "id": "islammdjihadul817-lgtm-calcuva",
+  "name": "CALCUVA",
+  "author": "islammdjihadul817-lgtm",
+  "publisher": "islammdjihadul817-lgtm",
+  "kind": "project",
+  "language": "Java",
+  "featured": false,
+  "accent": "#FF941A",
+  "updated": "2026-12-12",
+  "zip": "downloads\/islammdjihadul817-lgtm-calcuva.zip",
+  "tags": [
+    "utility"
+  ],
+  "description": "Jab mere aas-paas sab log bad hai… toh main kyu rahu good, I too am bad… very baaad.",
+  "category": "Utility",
+  "size": "0.1 MB",
+  "icon": "icons\/islammdjihadul817-lgtm-calcuva.png",
+  "screens": [
+    "screens\/islammdjihadul817-lgtm-calcuva\/1.jpg"
+  ]
+}
